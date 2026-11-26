@@ -182,10 +182,6 @@ def doc_to_portfolio(docs: list[dict]) -> dict:
             portfolio.setdefault("personal", {})
             loc = personal.get("city", "")
             portfolio["personal"]["location"] = loc
-        if personal.get("phone"):
-            portfolio["personal"]["phone"] = personal["phone"]
-        if personal.get("email"):
-            portfolio["personal"]["email"] = personal["email"]
         if personal.get("github"):
             portfolio["personal"]["github"] = personal["github"]
         if personal.get("linkedin"):
@@ -435,9 +431,13 @@ def smart_merge(existing: dict, fresh: dict) -> dict:
     merged = dict(existing)
 
     # Personal: actualizar solo campos que vienen de .adoc
-    for key in ("location", "phone", "email", "github", "linkedin"):
+    for key in ("location", "github", "linkedin"):
         if key in fresh.get("personal", {}):
             merged.setdefault("personal", {})[key] = fresh["personal"][key]
+
+    merged.setdefault("personal", {})
+    merged["personal"].pop("phone", None)
+    merged["personal"].pop("email", None)
 
     if fresh.get("summary"):
         merged["summary"] = fresh["summary"]
