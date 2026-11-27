@@ -2,8 +2,6 @@
   "personal": {
     "name": "Matías Vizancio Alevropulos Erlbaun",
     "title": "Ingeniero Civil Informático | Full Stack & QA Automation | Aspirante a MLOps",
-    "email": "70733014+MatiAlevMe@users.noreply.github.com",
-    "phone": "",
     "location": "Viña del Mar, Chile",
     "github": "https://github.com/MatiAlevMe/",
     "linkedin": "https://www.linkedin.com/in/matias-alevropulos/",
@@ -386,23 +384,13 @@
       "name": "Marcela Torres",
       "role": "Service Delivery Manager",
       "company": "Connectis (Getronics)",
-      "text": null,
-      "contact": {
-        "email": "",
-        "phone": "",
-        "linkedin": ""
-      }
+      "text": null
     },
     {
       "name": "Andrés Parra",
       "role": null,
       "company": "Banco de Crédito e Inversiones (BCI)",
-      "text": "Matías posee una capacidad analítica excepcional, logrando balancear la visión técnica profunda con una gestión de proyectos impecable.",
-      "contact": {
-        "email": null,
-        "phone": "",
-        "linkedin": ""
-      }
+      "text": "Matías posee una capacidad analítica excepcional, logrando balancear la visión técnica profunda con una gestión de proyectos impecable."
     }
   ],
   "githubStats": {

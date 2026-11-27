@@ -4,14 +4,13 @@ export interface Props {
   title: string;
   summary: string;
   location: string;
-  email: string;
   github: string;
   linkedin: string;
   avatar?: string;
   languages?: { lang: string; level: string }[];
 }
 
-const { name, title, summary, location, email, github, linkedin, avatar, languages } = Astro.props;
+const { name, title, summary, location, github, linkedin, avatar, languages } = Astro.props;
 ---
 
 <section class="min-h-screen flex items-center justify-center px-4 pt-16 relative overflow-hidden">
@@ -43,7 +42,7 @@ const { name, title, summary, location, email, github, linkedin, avatar, languag
       ))}
     </div>
     <div class="flex items-center justify-center gap-4">
-      <a href={`mailto:${email}`} class="px-6 py-3 bg-primary text-surface font-semibold rounded-xl hover:bg-primary-light transition-all shadow-lg shadow-primary/20">
+      <a href="#contact" class="px-6 py-3 bg-primary text-surface font-semibold rounded-xl hover:bg-primary-light transition-all shadow-lg shadow-primary/20">
         Contactarme
       </a>
       <a href={github} target="_blank" rel="noopener" class="p-3 bg-white/5 rounded-xl hover:bg-white/10 transition-all" aria-label="GitHub">
